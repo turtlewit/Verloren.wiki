@@ -28,8 +28,9 @@ This page may get out of date.
 * End Game
   * Repair jump drive and complete star map OR go to stargate and repair and activate stargate.
 
-Resources:      |        Alien Tech:  
-Electronics     |        Star maps  
-Fuel            |        Tech Boosts  
-Metals          |        Alien Devices  
-Carbon          |        Gate Data  
+| Resources   | Alien Tech    |
+| ----------- | ------------- |
+| Electronics | Star maps     |
+| Fuel        | Tech Boosts   | 
+| Metals      | Alien Devices |  
+| Carbon      | Gate Data     |
