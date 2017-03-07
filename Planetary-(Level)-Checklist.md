@@ -28,3 +28,5 @@ This document outlines what needs to be created per planet.
 8. Loot
   * Weapons, Armor, Treasure, etc. 
   * Loot can be planted at random on enemies, found by exploration, planted in special areas or dungeons, or rewarded for quests. 
+9. Lore
+  * Stick lore in every place you can
